@@ -24,7 +24,10 @@
       ]
     },
     "embassy-net-driver-channel": {
-      "version": "0.4.0"
+      "version": "0.5.0",
+      "previous": {
+        "version": "0.4.0"
+      }
     },
     "embassy-nrf": {
       "version": "0.11.0"
@@ -36,13 +39,19 @@
       "version": "0.6.0"
     },
     "embassy-sync": {
-      "version": "0.8.0"
+      "version": "0.9.0",
+      "previous": {
+        "version": "0.8.0"
+      }
     },
     "embassy-time": {
-      "version": "0.5.1"
+      "version": "0.5.2"
     },
     "embassy-usb": {
-      "version": "0.6.0"
+      "version": "0.7.0",
+      "previous": {
+        "version": "0.6.0"
+      }
     },
     "embassy-usb-logger": {
       "version": "0.6.0"
@@ -57,6 +66,17 @@
     "embassy-nrf": {
       "unavailable": [
         "gpiote"
+      ]
+    },
+    "embassy-rp": {
+      "unavailable": [
+        "chrono"
+      ]
+    },
+    "embassy-stm32": {
+      "unavailable": [
+        "exti",
+        "chrono"
       ]
     }
   }
